@@ -1,0 +1,21 @@
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  
+.button-container {
+  display: flex;       /* Aligns buttons horizontally */
+  gap: 15px;           /* Puts 15px of space between each button */
+}
+#y_btn{
+    background-color: rgb(218, 31, 31);
+    width: 50px;
+    height: 30px;
+}
+
+#n_btn{
+    background-color: rgb(121, 193, 99);
+    width: 50px;
+    height: 30px;
+}
