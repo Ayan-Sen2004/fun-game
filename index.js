@@ -23,6 +23,6 @@ function moveButton() {
         yesBtn.addEventListener('click', () => {
             // A tiny delay ensures the user sees the "tap" animation before the alert pops up
             setTimeout(() => {
-                alert("Love you a lot! ❤️🚀");
+                alert("Yehheee... Now we are best Friends... ❤️🚀");
             }, 150); 
         });
